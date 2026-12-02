@@ -863,9 +863,9 @@
       "opp_rush_tds_allowed": 0.562
     },
     "ATL": {
-      "opp_fantasy_allowed_pos": 21.863,
+      "opp_fantasy_allowed_pos": 22.062,
       "opp_pass_yards_allowed": 0.0,
-      "opp_rush_yards_allowed": 101.312,
+      "opp_rush_yards_allowed": 103.312,
       "opp_rec_yards_allowed_pos": 29.812,
       "opp_pass_tds_allowed": 0.0,
       "opp_rush_tds_allowed": 0.562
@@ -927,10 +927,10 @@
       "opp_rush_tds_allowed": 1.0
     },
     "KC": {
-      "opp_fantasy_allowed_pos": 19.669,
+      "opp_fantasy_allowed_pos": 19.85,
       "opp_pass_yards_allowed": 0.0,
       "opp_rush_yards_allowed": 82.688,
-      "opp_rec_yards_allowed_pos": 29.625,
+      "opp_rec_yards_allowed_pos": 30.188,
       "opp_pass_tds_allowed": 0.0,
       "opp_rush_tds_allowed": 0.5
     },
@@ -991,10 +991,10 @@
       "opp_rush_tds_allowed": 0.75
     },
     "NYG": {
-      "opp_fantasy_allowed_pos": 25.719,
+      "opp_fantasy_allowed_pos": 25.788,
       "opp_pass_yards_allowed": 0.0,
       "opp_rush_yards_allowed": 118.125,
-      "opp_rec_yards_allowed_pos": 31.562,
+      "opp_rec_yards_allowed_pos": 31.625,
       "opp_pass_tds_allowed": 0.0,
       "opp_rush_tds_allowed": 0.812
     },
@@ -1007,10 +1007,10 @@
       "opp_rush_tds_allowed": 0.625
     },
     "TEN": {
-      "opp_fantasy_allowed_pos": 22.125,
+      "opp_fantasy_allowed_pos": 22.575,
       "opp_pass_yards_allowed": 0.0,
       "opp_rush_yards_allowed": 93.625,
-      "opp_rec_yards_allowed_pos": 28.25,
+      "opp_rec_yards_allowed_pos": 28.375,
       "opp_pass_tds_allowed": 0.0,
       "opp_rush_tds_allowed": 1.0
     },
@@ -1073,9 +1073,9 @@
       "opp_rush_tds_allowed": 0.0
     },
     "ATL": {
-      "opp_fantasy_allowed_pos": 33.087,
+      "opp_fantasy_allowed_pos": 32.888,
       "opp_pass_yards_allowed": 0.0,
-      "opp_rush_yards_allowed": 5.562,
+      "opp_rush_yards_allowed": 3.562,
       "opp_rec_yards_allowed_pos": 144.688,
       "opp_pass_tds_allowed": 0.0,
       "opp_rush_tds_allowed": 0.0

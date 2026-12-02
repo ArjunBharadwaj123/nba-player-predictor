@@ -4,13 +4,13 @@
     "QB": {
       "position": "QB",
       "calibration": {
-        "attempts": 1.2,
-        "completions": 1.2,
-        "passing_yards": 1.2,
-        "passing_tds": 1.3,
-        "passing_interceptions": 1.15,
-        "rushing_yards": 1.3,
-        "rushing_tds": 1.05
+        "attempts": 1.1,
+        "completions": 1.1,
+        "passing_yards": 1.1,
+        "passing_tds": 1.2,
+        "passing_interceptions": 1.05,
+        "rushing_yards": 1.25,
+        "rushing_tds": 1.0
       },
       "train_date_range": [
         "2018-09-06",
@@ -22,275 +22,275 @@
       ],
       "targets": {
         "attempts": {
-          "mae": 8.629,
-          "rmse": 10.943,
-          "r2": 0.311,
+          "mae": 8.525,
+          "rmse": 10.864,
+          "r2": 0.321,
           "baseline_mae": 9.106,
-          "improvement_over_baseline": 0.052,
+          "improvement_over_baseline": 0.064,
           "beats_baseline": true,
-          "interval_coverage_p15_p85": 0.606,
-          "interval_coverage_calibrated": 0.705,
-          "calibration_factor": 1.2,
+          "interval_coverage_p15_p85": 0.673,
+          "interval_coverage_calibrated": 0.713,
+          "calibration_factor": 1.1,
           "n_train": 4074,
           "n_eval": 1018,
           "top_features": [
             [
               "is_starter",
-              0.0757
+              0.0752
             ],
             [
               "depth_rank",
-              0.0701
+              0.0644
             ],
             [
               "completions_prev",
-              0.0285
+              0.0325
             ],
             [
               "passing_yards_roll5",
-              0.0248
+              0.0195
             ],
             [
               "passing_first_downs_roll5",
-              0.0193
+              0.0171
             ],
             [
-              "passing_first_downs_prev",
-              0.0151
+              "fantasy_points_roll5",
+              0.0166
             ]
           ]
         },
         "completions": {
-          "mae": 5.866,
-          "rmse": 7.332,
-          "r2": 0.315,
+          "mae": 5.87,
+          "rmse": 7.339,
+          "r2": 0.314,
           "baseline_mae": 6.185,
-          "improvement_over_baseline": 0.052,
+          "improvement_over_baseline": 0.051,
           "beats_baseline": true,
-          "interval_coverage_p15_p85": 0.616,
-          "interval_coverage_calibrated": 0.726,
-          "calibration_factor": 1.2,
+          "interval_coverage_p15_p85": 0.67,
+          "interval_coverage_calibrated": 0.716,
+          "calibration_factor": 1.1,
           "n_train": 4074,
           "n_eval": 1018,
           "top_features": [
             [
               "is_starter",
-              0.0869
+              0.073
             ],
             [
               "depth_rank",
-              0.0754
-            ],
-            [
-              "passing_first_downs_ewma",
-              0.032
-            ],
-            [
-              "passing_yards_roll5",
-              0.0268
+              0.0713
             ],
             [
               "completions_prev",
-              0.0257
+              0.0288
             ],
             [
-              "passing_first_downs_roll5",
-              0.0252
+              "completions_roll5",
+              0.0253
+            ],
+            [
+              "passing_first_downs_ewma",
+              0.0159
+            ],
+            [
+              "fantasy_points_roll5",
+              0.0156
             ]
           ]
         },
         "passing_yards": {
-          "mae": 69.14,
-          "rmse": 85.698,
-          "r2": 0.313,
+          "mae": 67.945,
+          "rmse": 84.747,
+          "r2": 0.328,
           "baseline_mae": 73.714,
-          "improvement_over_baseline": 0.062,
+          "improvement_over_baseline": 0.078,
           "beats_baseline": true,
-          "interval_coverage_p15_p85": 0.614,
-          "interval_coverage_calibrated": 0.719,
+          "interval_coverage_p15_p85": 0.651,
+          "interval_coverage_calibrated": 0.701,
+          "calibration_factor": 1.1,
+          "n_train": 4074,
+          "n_eval": 1018,
+          "top_features": [
+            [
+              "depth_rank",
+              0.1333
+            ],
+            [
+              "is_starter",
+              0.1136
+            ],
+            [
+              "completions_prev",
+              0.0259
+            ],
+            [
+              "completions_roll5",
+              0.0259
+            ],
+            [
+              "passing_first_downs_roll8",
+              0.0239
+            ],
+            [
+              "passing_first_downs_ewma",
+              0.0182
+            ]
+          ]
+        },
+        "passing_tds": {
+          "mae": 0.878,
+          "rmse": 1.132,
+          "r2": 0.101,
+          "baseline_mae": 0.931,
+          "improvement_over_baseline": 0.056,
+          "beats_baseline": true,
+          "interval_coverage_p15_p85": 0.551,
+          "interval_coverage_calibrated": 0.732,
           "calibration_factor": 1.2,
           "n_train": 4074,
           "n_eval": 1018,
           "top_features": [
             [
               "depth_rank",
-              0.1288
+              0.0523
             ],
             [
               "is_starter",
-              0.082
-            ],
-            [
-              "completions_ewma",
-              0.0296
-            ],
-            [
-              "passing_first_downs_ewma",
-              0.0264
-            ],
-            [
-              "completions_prev",
-              0.024
-            ],
-            [
-              "passing_yards_ewma",
-              0.0214
-            ]
-          ]
-        },
-        "passing_tds": {
-          "mae": 0.873,
-          "rmse": 1.124,
-          "r2": 0.114,
-          "baseline_mae": 0.931,
-          "improvement_over_baseline": 0.063,
-          "beats_baseline": true,
-          "interval_coverage_p15_p85": 0.475,
-          "interval_coverage_calibrated": 0.728,
-          "calibration_factor": 1.3,
-          "n_train": 4074,
-          "n_eval": 1018,
-          "top_features": [
-            [
-              "is_starter",
-              0.0464
-            ],
-            [
-              "depth_rank",
-              0.0455
-            ],
-            [
-              "fantasy_points_ppr_ewma",
-              0.0309
+              0.0417
             ],
             [
               "fantasy_points_ewma",
-              0.0189
+              0.0233
             ],
             [
-              "passing_yards_ewma",
-              0.0188
+              "fantasy_points_ppr_ewma",
+              0.0203
             ],
             [
               "fantasy_points_component_season_avg",
-              0.0167
+              0.017
+            ],
+            [
+              "passing_yards_ewma",
+              0.0158
             ]
           ]
         },
         "passing_interceptions": {
-          "mae": 0.658,
-          "rmse": 0.794,
-          "r2": 0.027,
+          "mae": 0.66,
+          "rmse": 0.795,
+          "r2": 0.023,
           "baseline_mae": 0.662,
-          "improvement_over_baseline": 0.005,
+          "improvement_over_baseline": 0.003,
           "beats_baseline": true,
-          "interval_coverage_p15_p85": 0.417,
-          "interval_coverage_calibrated": 0.709,
-          "calibration_factor": 1.15,
-          "n_train": 4074,
-          "n_eval": 1018,
-          "top_features": [
-            [
-              "offense_pct_roll3",
-              0.011
-            ],
-            [
-              "fantasy_points_component_prev",
-              0.0108
-            ],
-            [
-              "passing_tds_roll5",
-              0.0091
-            ],
-            [
-              "passing_air_yards_roll5",
-              0.0091
-            ],
-            [
-              "completions_roll5",
-              0.0087
-            ],
-            [
-              "targets_trend",
-              0.0086
-            ]
-          ]
-        },
-        "rushing_yards": {
-          "mae": 11.427,
-          "rmse": 15.783,
-          "r2": 0.289,
-          "baseline_mae": 12.144,
-          "improvement_over_baseline": 0.059,
-          "beats_baseline": true,
-          "interval_coverage_p15_p85": 0.572,
-          "interval_coverage_calibrated": 0.701,
-          "calibration_factor": 1.3,
-          "n_train": 4074,
-          "n_eval": 1018,
-          "top_features": [
-            [
-              "carries_roll5",
-              0.0683
-            ],
-            [
-              "rushing_yards_ewma",
-              0.0481
-            ],
-            [
-              "carries_ewma",
-              0.042
-            ],
-            [
-              "rushing_yards_season_avg",
-              0.0363
-            ],
-            [
-              "carries_roll8",
-              0.0208
-            ],
-            [
-              "rushing_yards_roll8",
-              0.0141
-            ]
-          ]
-        },
-        "rushing_tds": {
-          "mae": 0.252,
-          "rmse": 0.423,
-          "r2": 0.089,
-          "baseline_mae": 0.25,
-          "improvement_over_baseline": -0.008,
-          "beats_baseline": false,
-          "interval_coverage_p15_p85": 0.566,
-          "interval_coverage_calibrated": 0.767,
+          "interval_coverage_p15_p85": 0.428,
+          "interval_coverage_calibrated": 0.766,
           "calibration_factor": 1.05,
           "n_train": 4074,
           "n_eval": 1018,
           "top_features": [
             [
+              "fantasy_points_roll5",
+              0.0138
+            ],
+            [
+              "fantasy_points_ppr_roll5",
+              0.0123
+            ],
+            [
+              "fantasy_points_component_prev",
+              0.0106
+            ],
+            [
+              "fantasy_points_ppr_prev",
+              0.0102
+            ],
+            [
+              "passing_first_downs_prev",
+              0.0096
+            ],
+            [
+              "offense_pct_prev",
+              0.0091
+            ]
+          ]
+        },
+        "rushing_yards": {
+          "mae": 11.509,
+          "rmse": 15.849,
+          "r2": 0.283,
+          "baseline_mae": 12.144,
+          "improvement_over_baseline": 0.052,
+          "beats_baseline": true,
+          "interval_coverage_p15_p85": 0.605,
+          "interval_coverage_calibrated": 0.701,
+          "calibration_factor": 1.25,
+          "n_train": 4074,
+          "n_eval": 1018,
+          "top_features": [
+            [
+              "carries_ewma",
+              0.0822
+            ],
+            [
+              "carries_roll5",
+              0.0719
+            ],
+            [
               "rushing_yards_ewma",
-              0.0536
+              0.0384
             ],
             [
               "rushing_yards_season_avg",
-              0.0289
+              0.0233
             ],
             [
-              "rushing_first_downs_roll8",
-              0.0211
+              "completions_prev",
+              0.013
+            ],
+            [
+              "rushing_first_downs_ewma",
+              0.0127
+            ]
+          ]
+        },
+        "rushing_tds": {
+          "mae": 0.25,
+          "rmse": 0.424,
+          "r2": 0.087,
+          "baseline_mae": 0.25,
+          "improvement_over_baseline": -0.001,
+          "beats_baseline": false,
+          "interval_coverage_p15_p85": 0.862,
+          "interval_coverage_calibrated": 0.862,
+          "calibration_factor": 1.0,
+          "n_train": 4074,
+          "n_eval": 1018,
+          "top_features": [
+            [
+              "rushing_yards_ewma",
+              0.0603
+            ],
+            [
+              "rushing_first_downs_season_avg",
+              0.0347
+            ],
+            [
+              "rushing_yards_season_avg",
+              0.0319
             ],
             [
               "rushing_first_downs_ewma",
               0.0189
             ],
             [
-              "rushing_first_downs_season_avg",
-              0.0187
+              "carries_ewma",
+              0.0183
             ],
             [
-              "carries_ewma",
-              0.0176
+              "carries_roll8",
+              0.0148
             ]
           ]
         }
@@ -299,12 +299,12 @@
     "RB": {
       "position": "RB",
       "calibration": {
-        "carries": 1.1,
-        "rushing_yards": 1.1,
-        "rushing_tds": 1.05,
-        "targets": 1.05,
-        "receptions": 1.05,
-        "receiving_yards": 1.05,
+        "carries": 1.05,
+        "rushing_yards": 1.0,
+        "rushing_tds": 1.0,
+        "targets": 1.0,
+        "receptions": 1.0,
+        "receiving_yards": 1.0,
         "receiving_tds": 1.0
       },
       "train_date_range": [
@@ -317,275 +317,275 @@
       ],
       "targets": {
         "carries": {
-          "mae": 3.237,
-          "rmse": 4.432,
-          "r2": 0.606,
-          "baseline_mae": 3.336,
-          "improvement_over_baseline": 0.03,
+          "mae": 3.224,
+          "rmse": 4.433,
+          "r2": 0.605,
+          "baseline_mae": 3.316,
+          "improvement_over_baseline": 0.028,
           "beats_baseline": true,
-          "interval_coverage_p15_p85": 0.607,
-          "interval_coverage_calibrated": 0.706,
-          "calibration_factor": 1.1,
-          "n_train": 10300,
-          "n_eval": 2575,
+          "interval_coverage_p15_p85": 0.694,
+          "interval_coverage_calibrated": 0.738,
+          "calibration_factor": 1.05,
+          "n_train": 10345,
+          "n_eval": 2586,
           "top_features": [
             [
               "rushing_yards_ewma",
-              0.19
+              0.1837
             ],
             [
               "carries_ewma",
-              0.1047
+              0.1081
             ],
             [
               "carries_roll3",
-              0.0535
+              0.0595
+            ],
+            [
+              "rushing_yards_roll5",
+              0.0298
             ],
             [
               "carries_roll5",
-              0.03
+              0.028
             ],
             [
-              "rushing_first_downs_ewma",
-              0.0221
-            ],
-            [
-              "rushing_yards_roll3",
-              0.0194
+              "carries_roll8",
+              0.0143
             ]
           ]
         },
         "rushing_yards": {
-          "mae": 18.395,
-          "rmse": 27.203,
-          "r2": 0.453,
-          "baseline_mae": 19.202,
-          "improvement_over_baseline": 0.042,
+          "mae": 18.399,
+          "rmse": 27.152,
+          "r2": 0.454,
+          "baseline_mae": 19.112,
+          "improvement_over_baseline": 0.037,
           "beats_baseline": true,
-          "interval_coverage_p15_p85": 0.613,
-          "interval_coverage_calibrated": 0.742,
-          "calibration_factor": 1.1,
-          "n_train": 10300,
-          "n_eval": 2575,
+          "interval_coverage_p15_p85": 0.704,
+          "interval_coverage_calibrated": 0.704,
+          "calibration_factor": 1.0,
+          "n_train": 10345,
+          "n_eval": 2586,
           "top_features": [
             [
               "rushing_yards_ewma",
-              0.1468
-            ],
-            [
-              "carries_ewma",
-              0.0531
+              0.1193
             ],
             [
               "rushing_yards_roll5",
-              0.0461
+              0.0819
             ],
             [
-              "fantasy_points_ewma",
-              0.0424
+              "carries_ewma",
+              0.0541
             ],
             [
               "carries_roll3",
-              0.0269
+              0.0369
             ],
             [
-              "rushing_yards_roll3",
-              0.0136
+              "fantasy_points_ewma",
+              0.0242
+            ],
+            [
+              "fantasy_points_component_ewma",
+              0.014
             ]
           ]
         },
         "rushing_tds": {
           "mae": 0.314,
-          "rmse": 0.49,
+          "rmse": 0.488,
           "r2": 0.138,
-          "baseline_mae": 0.313,
-          "improvement_over_baseline": -0.005,
+          "baseline_mae": 0.31,
+          "improvement_over_baseline": -0.01,
           "beats_baseline": false,
-          "interval_coverage_p15_p85": 0.545,
-          "interval_coverage_calibrated": 0.737,
-          "calibration_factor": 1.05,
-          "n_train": 10300,
-          "n_eval": 2575,
+          "interval_coverage_p15_p85": 0.74,
+          "interval_coverage_calibrated": 0.74,
+          "calibration_factor": 1.0,
+          "n_train": 10345,
+          "n_eval": 2586,
           "top_features": [
             [
               "carries_ewma",
-              0.0672
+              0.0779
             ],
             [
               "rushing_yards_ewma",
-              0.0566
-            ],
-            [
-              "carries_roll3",
-              0.0373
-            ],
-            [
-              "rushing_yards_roll5",
-              0.0309
-            ],
-            [
-              "carries_roll5",
-              0.026
+              0.0637
             ],
             [
               "carries_roll8",
-              0.0254
+              0.037
+            ],
+            [
+              "carries_roll3",
+              0.0326
+            ],
+            [
+              "fantasy_points_ewma",
+              0.0257
+            ],
+            [
+              "rushing_first_downs_ewma",
+              0.0252
             ]
           ]
         },
         "targets": {
-          "mae": 1.192,
-          "rmse": 1.623,
-          "r2": 0.39,
-          "baseline_mae": 1.228,
-          "improvement_over_baseline": 0.029,
+          "mae": 1.186,
+          "rmse": 1.616,
+          "r2": 0.395,
+          "baseline_mae": 1.225,
+          "improvement_over_baseline": 0.032,
           "beats_baseline": true,
-          "interval_coverage_p15_p85": 0.586,
-          "interval_coverage_calibrated": 0.729,
-          "calibration_factor": 1.05,
-          "n_train": 10300,
-          "n_eval": 2575,
+          "interval_coverage_p15_p85": 0.736,
+          "interval_coverage_calibrated": 0.736,
+          "calibration_factor": 1.0,
+          "n_train": 10345,
+          "n_eval": 2586,
           "top_features": [
             [
               "targets_ewma",
-              0.1032
+              0.1431
             ],
             [
               "receptions_ewma",
-              0.0934
+              0.0806
             ],
             [
               "target_share_ewma",
-              0.0332
+              0.0425
             ],
             [
-              "targets_roll3",
-              0.0304
+              "target_share_season_avg",
+              0.0186
             ],
             [
-              "targets_roll5",
-              0.0242
+              "receiving_yards_ewma",
+              0.016
             ],
             [
-              "targets_roll8",
-              0.019
+              "offense_pct_prev",
+              0.0152
             ]
           ]
         },
         "receptions": {
-          "mae": 1.015,
-          "rmse": 1.384,
-          "r2": 0.359,
-          "baseline_mae": 1.05,
-          "improvement_over_baseline": 0.033,
+          "mae": 1.016,
+          "rmse": 1.383,
+          "r2": 0.358,
+          "baseline_mae": 1.047,
+          "improvement_over_baseline": 0.03,
           "beats_baseline": true,
-          "interval_coverage_p15_p85": 0.591,
-          "interval_coverage_calibrated": 0.734,
-          "calibration_factor": 1.05,
-          "n_train": 10300,
-          "n_eval": 2575,
+          "interval_coverage_p15_p85": 0.733,
+          "interval_coverage_calibrated": 0.733,
+          "calibration_factor": 1.0,
+          "n_train": 10345,
+          "n_eval": 2586,
           "top_features": [
             [
               "receptions_ewma",
-              0.0913
+              0.0988
             ],
             [
               "targets_ewma",
-              0.0785
-            ],
-            [
-              "receiving_yards_ewma",
-              0.0278
-            ],
-            [
-              "target_share_ewma",
-              0.0271
+              0.0777
             ],
             [
               "targets_roll5",
-              0.0266
+              0.0582
             ],
             [
-              "targets_roll3",
-              0.0252
+              "target_share_ewma",
+              0.0515
+            ],
+            [
+              "receiving_yards_ewma",
+              0.0234
+            ],
+            [
+              "target_share_roll5",
+              0.0194
             ]
           ]
         },
         "receiving_yards": {
-          "mae": 9.623,
-          "rmse": 14.07,
-          "r2": 0.253,
-          "baseline_mae": 9.902,
-          "improvement_over_baseline": 0.028,
+          "mae": 9.689,
+          "rmse": 14.091,
+          "r2": 0.248,
+          "baseline_mae": 9.87,
+          "improvement_over_baseline": 0.018,
           "beats_baseline": true,
-          "interval_coverage_p15_p85": 0.559,
-          "interval_coverage_calibrated": 0.781,
-          "calibration_factor": 1.05,
-          "n_train": 10300,
-          "n_eval": 2575,
+          "interval_coverage_p15_p85": 0.75,
+          "interval_coverage_calibrated": 0.75,
+          "calibration_factor": 1.0,
+          "n_train": 10345,
+          "n_eval": 2586,
           "top_features": [
             [
-              "target_share_roll8",
-              0.0509
-            ],
-            [
-              "targets_ewma",
-              0.05
-            ],
-            [
               "receiving_yards_ewma",
-              0.0489
+              0.0583
             ],
             [
               "receptions_ewma",
-              0.038
+              0.0463
             ],
             [
-              "targets_roll8",
-              0.0355
+              "targets_ewma",
+              0.043
             ],
             [
-              "receiving_yards_season_avg",
-              0.0284
+              "wopr_ewma",
+              0.0329
+            ],
+            [
+              "target_share_ewma",
+              0.0319
+            ],
+            [
+              "target_share_roll8",
+              0.0295
             ]
           ]
         },
         "receiving_tds": {
-          "mae": 0.1,
+          "mae": 0.102,
           "rmse": 0.247,
-          "r2": 0.048,
+          "r2": 0.043,
           "baseline_mae": 0.107,
-          "improvement_over_baseline": 0.069,
+          "improvement_over_baseline": 0.047,
           "beats_baseline": true,
-          "interval_coverage_p15_p85": 0.706,
-          "interval_coverage_calibrated": 0.753,
+          "interval_coverage_p15_p85": 0.942,
+          "interval_coverage_calibrated": 0.942,
           "calibration_factor": 1.0,
-          "n_train": 10300,
-          "n_eval": 2575,
+          "n_train": 10345,
+          "n_eval": 2586,
           "top_features": [
             [
-              "target_share_roll8",
-              0.0321
-            ],
-            [
-              "targets_roll3",
-              0.0318
+              "target_share_ewma",
+              0.0413
             ],
             [
               "receptions_roll5",
-              0.0311
+              0.0377
+            ],
+            [
+              "targets_roll8",
+              0.0321
+            ],
+            [
+              "fantasy_points_ppr_roll8",
+              0.0319
             ],
             [
               "targets_ewma",
-              0.0261
+              0.03
             ],
             [
               "receptions_ewma",
-              0.0261
-            ],
-            [
-              "wopr_ewma",
-              0.0252
+              0.0253
             ]
           ]
         }
@@ -594,9 +594,9 @@
     "WR": {
       "position": "WR",
       "calibration": {
-        "targets": 1.1,
-        "receptions": 1.1,
-        "receiving_yards": 1.05,
+        "targets": 1.05,
+        "receptions": 1.0,
+        "receiving_yards": 1.0,
         "receiving_tds": 1.0,
         "rushing_yards": 1.0
       },
@@ -610,197 +610,197 @@
       ],
       "targets": {
         "targets": {
-          "mae": 1.77,
-          "rmse": 2.364,
-          "r2": 0.549,
-          "baseline_mae": 1.868,
-          "improvement_over_baseline": 0.052,
+          "mae": 1.772,
+          "rmse": 2.367,
+          "r2": 0.547,
+          "baseline_mae": 1.87,
+          "improvement_over_baseline": 0.053,
           "beats_baseline": true,
-          "interval_coverage_p15_p85": 0.613,
-          "interval_coverage_calibrated": 0.713,
-          "calibration_factor": 1.1,
-          "n_train": 15268,
-          "n_eval": 3817,
+          "interval_coverage_p15_p85": 0.691,
+          "interval_coverage_calibrated": 0.729,
+          "calibration_factor": 1.05,
+          "n_train": 15243,
+          "n_eval": 3810,
           "top_features": [
             [
               "targets_ewma",
-              0.1452
+              0.1575
             ],
             [
               "receiving_first_downs_ewma",
-              0.094
-            ],
-            [
-              "offense_pct_ewma",
-              0.0634
-            ],
-            [
-              "receiving_yards_ewma",
-              0.0574
+              0.0814
             ],
             [
               "receptions_ewma",
-              0.0543
+              0.0779
+            ],
+            [
+              "offense_pct_ewma",
+              0.066
             ],
             [
               "fantasy_points_ppr_ewma",
-              0.0321
+              0.039
+            ],
+            [
+              "fantasy_points_component_ewma",
+              0.0345
             ]
           ]
         },
         "receptions": {
-          "mae": 1.304,
-          "rmse": 1.762,
+          "mae": 1.301,
+          "rmse": 1.761,
           "r2": 0.488,
-          "baseline_mae": 1.374,
-          "improvement_over_baseline": 0.051,
+          "baseline_mae": 1.376,
+          "improvement_over_baseline": 0.055,
           "beats_baseline": true,
-          "interval_coverage_p15_p85": 0.599,
-          "interval_coverage_calibrated": 0.743,
-          "calibration_factor": 1.1,
-          "n_train": 15268,
-          "n_eval": 3817,
+          "interval_coverage_p15_p85": 0.724,
+          "interval_coverage_calibrated": 0.724,
+          "calibration_factor": 1.0,
+          "n_train": 15243,
+          "n_eval": 3810,
           "top_features": [
             [
               "targets_ewma",
-              0.1313
+              0.1362
             ],
             [
               "receiving_first_downs_ewma",
-              0.1024
+              0.0963
             ],
             [
               "receptions_ewma",
-              0.0664
+              0.0734
             ],
             [
               "fantasy_points_component_ewma",
-              0.0531
-            ],
-            [
-              "receptions_roll8",
-              0.0273
+              0.0654
             ],
             [
               "fantasy_points_ppr_ewma",
-              0.0262
+              0.0303
+            ],
+            [
+              "receiving_yards_ewma",
+              0.0281
             ]
           ]
         },
         "receiving_yards": {
-          "mae": 20.221,
-          "rmse": 27.646,
-          "r2": 0.384,
-          "baseline_mae": 20.996,
+          "mae": 20.243,
+          "rmse": 27.707,
+          "r2": 0.382,
+          "baseline_mae": 21.031,
           "improvement_over_baseline": 0.037,
           "beats_baseline": true,
-          "interval_coverage_p15_p85": 0.607,
-          "interval_coverage_calibrated": 0.747,
-          "calibration_factor": 1.05,
-          "n_train": 15268,
-          "n_eval": 3817,
+          "interval_coverage_p15_p85": 0.722,
+          "interval_coverage_calibrated": 0.722,
+          "calibration_factor": 1.0,
+          "n_train": 15243,
+          "n_eval": 3810,
           "top_features": [
             [
-              "fantasy_points_component_ewma",
-              0.1569
-            ],
-            [
               "fantasy_points_ppr_ewma",
-              0.1326
+              0.1541
             ],
             [
               "receiving_first_downs_ewma",
-              0.0723
+              0.0962
             ],
             [
               "receiving_yards_ewma",
-              0.051
+              0.0629
             ],
             [
-              "fantasy_points_ppr_season_avg",
-              0.0319
+              "fantasy_points_component_ewma",
+              0.0487
             ],
             [
               "targets_ewma",
-              0.0311
+              0.0298
+            ],
+            [
+              "receiving_yards_season_avg",
+              0.0204
             ]
           ]
         },
         "receiving_tds": {
-          "mae": 0.294,
-          "rmse": 0.446,
-          "r2": 0.091,
+          "mae": 0.296,
+          "rmse": 0.447,
+          "r2": 0.088,
           "baseline_mae": 0.296,
-          "improvement_over_baseline": 0.004,
-          "beats_baseline": true,
-          "interval_coverage_p15_p85": 0.705,
-          "interval_coverage_calibrated": 0.706,
+          "improvement_over_baseline": -0.0,
+          "beats_baseline": false,
+          "interval_coverage_p15_p85": 0.889,
+          "interval_coverage_calibrated": 0.889,
           "calibration_factor": 1.0,
-          "n_train": 15268,
-          "n_eval": 3817,
+          "n_train": 15243,
+          "n_eval": 3810,
           "top_features": [
             [
               "fantasy_points_ppr_ewma",
-              0.0753
-            ],
-            [
-              "fantasy_points_component_ewma",
-              0.0691
+              0.0929
             ],
             [
               "receiving_first_downs_ewma",
-              0.0492
+              0.0614
             ],
             [
               "fantasy_points_ewma",
-              0.0209
+              0.0405
             ],
             [
-              "fantasy_points_component_season_avg",
-              0.0201
+              "receiving_yards_ewma",
+              0.0275
             ],
             [
               "receiving_first_downs_season_avg",
-              0.02
+              0.023
+            ],
+            [
+              "fantasy_points_component_ewma",
+              0.0192
             ]
           ]
         },
         "rushing_yards": {
-          "mae": 1.575,
-          "rmse": 3.417,
-          "r2": 0.079,
-          "baseline_mae": 1.388,
-          "improvement_over_baseline": -0.134,
+          "mae": 1.586,
+          "rmse": 3.39,
+          "r2": 0.077,
+          "baseline_mae": 1.378,
+          "improvement_over_baseline": -0.152,
           "beats_baseline": false,
-          "interval_coverage_p15_p85": 0.738,
-          "interval_coverage_calibrated": 0.738,
+          "interval_coverage_p15_p85": 0.887,
+          "interval_coverage_calibrated": 0.887,
           "calibration_factor": 1.0,
-          "n_train": 15268,
-          "n_eval": 3817,
+          "n_train": 15243,
+          "n_eval": 3810,
           "top_features": [
             [
-              "fantasy_points_ppr_ewma",
-              0.0258
-            ],
-            [
-              "receiving_first_downs_roll5_std",
-              0.0251
+              "fantasy_points_season_avg",
+              0.03
             ],
             [
               "carries_ewma",
-              0.0224
-            ],
-            [
-              "fantasy_points_ppr_roll8",
-              0.0196
-            ],
-            [
-              "carries_roll8",
-              0.0185
+              0.0249
             ],
             [
               "fantasy_points_roll5",
-              0.0182
+              0.0247
+            ],
+            [
+              "carries_prev",
+              0.0228
+            ],
+            [
+              "receiving_first_downs_roll5_std",
+              0.0207
+            ],
+            [
+              "team_plays_per_game",
+              0.0189
             ]
           ]
         }
@@ -810,9 +810,9 @@
       "position": "TE",
       "calibration": {
         "targets": 1.15,
-        "receptions": 1.1,
+        "receptions": 1.05,
         "receiving_yards": 1.05,
-        "receiving_tds": 1.05
+        "receiving_tds": 1.0
       },
       "train_date_range": [
         "2018-09-06",
@@ -824,158 +824,158 @@
       ],
       "targets": {
         "targets": {
-          "mae": 1.486,
-          "rmse": 2.067,
-          "r2": 0.477,
+          "mae": 1.482,
+          "rmse": 2.064,
+          "r2": 0.479,
           "baseline_mae": 1.569,
-          "improvement_over_baseline": 0.053,
+          "improvement_over_baseline": 0.055,
           "beats_baseline": true,
-          "interval_coverage_p15_p85": 0.624,
-          "interval_coverage_calibrated": 0.722,
+          "interval_coverage_p15_p85": 0.644,
+          "interval_coverage_calibrated": 0.715,
           "calibration_factor": 1.15,
-          "n_train": 7611,
+          "n_train": 7612,
           "n_eval": 1902,
           "top_features": [
             [
               "targets_ewma",
-              0.1359
+              0.1508
             ],
             [
               "target_share_ewma",
-              0.0731
-            ],
-            [
-              "receptions_ewma",
-              0.0501
+              0.0552
             ],
             [
               "targets_roll5",
-              0.0385
+              0.0328
+            ],
+            [
+              "receptions_ewma",
+              0.0315
             ],
             [
               "targets_roll8",
-              0.0314
+              0.0276
             ],
             [
-              "receiving_air_yards_ewma",
-              0.0272
+              "wopr_ewma",
+              0.0245
             ]
           ]
         },
         "receptions": {
-          "mae": 1.217,
-          "rmse": 1.715,
+          "mae": 1.212,
+          "rmse": 1.716,
           "r2": 0.408,
           "baseline_mae": 1.309,
-          "improvement_over_baseline": 0.07,
+          "improvement_over_baseline": 0.074,
           "beats_baseline": true,
-          "interval_coverage_p15_p85": 0.577,
-          "interval_coverage_calibrated": 0.709,
-          "calibration_factor": 1.1,
-          "n_train": 7611,
+          "interval_coverage_p15_p85": 0.675,
+          "interval_coverage_calibrated": 0.735,
+          "calibration_factor": 1.05,
+          "n_train": 7612,
           "n_eval": 1902,
           "top_features": [
             [
               "target_share_ewma",
-              0.1369
+              0.1403
             ],
             [
               "targets_ewma",
-              0.0713
+              0.0813
             ],
             [
               "targets_roll5",
-              0.0464
+              0.0605
             ],
             [
-              "wopr_ewma",
-              0.0318
-            ],
-            [
-              "receptions_ewma",
-              0.0296
+              "targets_roll8",
+              0.0283
             ],
             [
               "receptions_roll8",
-              0.0292
+              0.0269
+            ],
+            [
+              "receptions_ewma",
+              0.024
             ]
           ]
         },
         "receiving_yards": {
-          "mae": 14.741,
-          "rmse": 20.272,
-          "r2": 0.37,
+          "mae": 14.762,
+          "rmse": 20.333,
+          "r2": 0.366,
           "baseline_mae": 15.404,
-          "improvement_over_baseline": 0.043,
+          "improvement_over_baseline": 0.042,
           "beats_baseline": true,
-          "interval_coverage_p15_p85": 0.592,
-          "interval_coverage_calibrated": 0.732,
+          "interval_coverage_p15_p85": 0.689,
+          "interval_coverage_calibrated": 0.744,
           "calibration_factor": 1.05,
-          "n_train": 7611,
+          "n_train": 7612,
           "n_eval": 1902,
           "top_features": [
             [
               "target_share_ewma",
-              0.1312
+              0.1171
             ],
             [
-              "receiving_yards_ewma",
-              0.0404
-            ],
-            [
-              "receptions_ewma",
-              0.0365
-            ],
-            [
-              "target_share_roll5",
-              0.0323
-            ],
-            [
-              "receiving_epa_season_avg",
-              0.0299
+              "fantasy_points_component_season_avg",
+              0.0431
             ],
             [
               "wopr_ewma",
-              0.0299
+              0.0429
+            ],
+            [
+              "receiving_yards_ewma",
+              0.0362
+            ],
+            [
+              "target_share_roll5",
+              0.036
+            ],
+            [
+              "receiving_epa_season_avg",
+              0.0341
             ]
           ]
         },
         "receiving_tds": {
-          "mae": 0.266,
+          "mae": 0.268,
           "rmse": 0.41,
-          "r2": 0.066,
+          "r2": 0.068,
           "baseline_mae": 0.258,
-          "improvement_over_baseline": -0.031,
+          "improvement_over_baseline": -0.039,
           "beats_baseline": false,
-          "interval_coverage_p15_p85": 0.545,
-          "interval_coverage_calibrated": 0.737,
-          "calibration_factor": 1.05,
-          "n_train": 7611,
+          "interval_coverage_p15_p85": 0.844,
+          "interval_coverage_calibrated": 0.844,
+          "calibration_factor": 1.0,
+          "n_train": 7612,
           "n_eval": 1902,
           "top_features": [
             [
+              "fantasy_points_component_roll8",
+              0.0393
+            ],
+            [
               "wopr_ewma",
-              0.0382
-            ],
-            [
-              "receiving_yards_ewma",
-              0.0332
-            ],
-            [
-              "targets_season_avg",
-              0.027
-            ],
-            [
-              "receiving_first_downs_season_avg",
-              0.0233
-            ],
-            [
-              "receiving_yards_roll5",
-              0.0216
+              0.0369
             ],
             [
               "targets_ewma",
-              0.0211
+              0.0347
+            ],
+            [
+              "receiving_yards_ewma",
+              0.0308
+            ],
+            [
+              "receiving_air_yards_ewma",
+              0.0298
+            ],
+            [
+              "targets_season_avg",
+              0.0232
             ]
           ]
         }
@@ -984,9 +984,9 @@
     "K": {
       "position": "K",
       "calibration": {
-        "field_goals_made": 1.2,
-        "extra_points_made": 1.35,
-        "kicking_points": 1.2
+        "field_goals_made": 1.1,
+        "extra_points_made": 1.2,
+        "kicking_points": 1.25
       },
       "train_date_range": [
         "2018-09-06",
@@ -998,119 +998,119 @@
       ],
       "targets": {
         "field_goals_made": {
-          "mae": 0.985,
+          "mae": 0.984,
           "rmse": 1.226,
           "r2": 0.013,
           "baseline_mae": 0.998,
-          "improvement_over_baseline": 0.013,
+          "improvement_over_baseline": 0.014,
           "beats_baseline": true,
           "interval_coverage_p15_p85": 0.634,
-          "interval_coverage_calibrated": 0.701,
-          "calibration_factor": 1.2,
+          "interval_coverage_calibrated": 0.751,
+          "calibration_factor": 1.1,
           "n_train": 3398,
           "n_eval": 849,
           "top_features": [
             [
-              "missing_weather",
-              0.0213
+              "fg_att_prev",
+              0.0212
             ],
             [
-              "targets_season_avg",
+              "missing_weather",
               0.0204
             ],
             [
               "team_tds_per_game",
-              0.0201
+              0.0187
             ],
             [
-              "pat_made_season_avg",
+              "bye_week_return",
+              0.0187
+            ],
+            [
+              "kicking_points_roll8",
               0.0183
             ],
             [
-              "team_off_epa",
-              0.0179
-            ],
-            [
-              "spread_line_team",
-              0.0175
+              "targets_ewma",
+              0.0174
             ]
           ]
         },
         "extra_points_made": {
-          "mae": 1.091,
-          "rmse": 1.362,
-          "r2": 0.148,
+          "mae": 1.094,
+          "rmse": 1.364,
+          "r2": 0.146,
           "baseline_mae": 1.19,
-          "improvement_over_baseline": 0.083,
+          "improvement_over_baseline": 0.08,
           "beats_baseline": true,
-          "interval_coverage_p15_p85": 0.583,
-          "interval_coverage_calibrated": 0.713,
-          "calibration_factor": 1.35,
+          "interval_coverage_p15_p85": 0.611,
+          "interval_coverage_calibrated": 0.702,
+          "calibration_factor": 1.2,
           "n_train": 3398,
           "n_eval": 849,
           "top_features": [
             [
               "implied_team_total",
-              0.0534
+              0.0627
             ],
             [
               "spread_line_team",
-              0.0283
+              0.0228
             ],
             [
-              "air_yards_share_season_avg",
-              0.0233
+              "fantasy_points_season_avg",
+              0.019
             ],
             [
-              "racr_ewma",
-              0.0209
+              "missing_weather",
+              0.0179
             ],
             [
-              "passing_interceptions_ewma",
-              0.0184
+              "air_yards_share_ewma",
+              0.0169
             ],
             [
-              "wopr_ewma",
-              0.0178
+              "missing_depth",
+              0.0165
             ]
           ]
         },
         "kicking_points": {
-          "mae": 3.597,
-          "rmse": 4.556,
-          "r2": 0.024,
+          "mae": 3.611,
+          "rmse": 4.566,
+          "r2": 0.02,
           "baseline_mae": 4.018,
-          "improvement_over_baseline": 0.105,
+          "improvement_over_baseline": 0.101,
           "beats_baseline": true,
-          "interval_coverage_p15_p85": 0.623,
-          "interval_coverage_calibrated": 0.714,
-          "calibration_factor": 1.2,
+          "interval_coverage_p15_p85": 0.598,
+          "interval_coverage_calibrated": 0.706,
+          "calibration_factor": 1.25,
           "n_train": 3398,
           "n_eval": 849,
           "top_features": [
             [
-              "spread_line_team",
-              0.027
+              "missing_weather",
+              0.0249
             ],
             [
-              "wind",
-              0.0247
+              "spread_line_team",
+              0.0232
+            ],
+            [
+              "is_indoor",
+              0.0198
             ],
             [
               "days_rest",
-              0.0217
+              0.0198
             ],
             [
-              "missing_weather",
-              0.0216
+              "div_game",
+              0.0195
             ],
             [
-              "is_starter",
-              0.0212
-            ],
-            [
-              "temp",
-              0.0209
+              "pat_att_prev",
+              0.0189
             ]
           ]
         }
@@ -1120,6 +1120,7 @@
   "failed_baselines": [
     "QB/rushing_tds",
     "RB/rushing_tds",
+    "WR/receiving_tds",
     "WR/rushing_yards",
     "TE/receiving_tds"
   ]

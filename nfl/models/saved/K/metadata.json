@@ -5,120 +5,120 @@
     "field_goals_made": {
       "n_rows": 4247,
       "objective": "count:poisson",
-      "residual_std": 1.1565811360061915,
+      "residual_std": 1.162421676040009,
       "y_mean": 1.6390393218742643,
       "top_features": [
         [
-          "missing_depth",
-          0.026322420686483383
-        ],
-        [
-          "completions_ewma",
-          0.0210806243121624
-        ],
-        [
-          "div_game",
-          0.020635193213820457
-        ],
-        [
-          "attempts_season_avg",
-          0.01842261105775833
-        ],
-        [
           "passing_epa_ewma",
-          0.018147937953472137
+          0.020351815968751907
         ],
         [
           "bye_week_return",
-          0.017897561192512512
+          0.019495997577905655
         ],
         [
-          "pat_made_ewma",
-          0.016054149717092514
+          "offense_pct_roll5",
+          0.01891898363828659
         ],
         [
-          "injury_designation_enc",
-          0.015975600108504295
+          "spread_line_team",
+          0.017699390649795532
+        ],
+        [
+          "kicking_points_roll8",
+          0.01725221984088421
+        ],
+        [
+          "depth_rank",
+          0.01669313758611679
+        ],
+        [
+          "pat_made_season_avg",
+          0.01659349538385868
+        ],
+        [
+          "target_share_season_avg",
+          0.01655249297618866
         ]
       ]
     },
     "extra_points_made": {
       "n_rows": 4247,
       "objective": "count:poisson",
-      "residual_std": 1.3066725978448674,
+      "residual_std": 1.288964152834411,
       "y_mean": 2.200847657169767,
       "top_features": [
         [
           "implied_team_total",
-          0.06534357368946075
+          0.06935223937034607
         ],
         [
           "spread_line_team",
-          0.03510979190468788
+          0.021711260080337524
         ],
         [
-          "attempts_ewma",
-          0.01862056367099285
+          "pat_made_roll5",
+          0.021550657227635384
         ],
         [
           "team_off_epa",
-          0.01861697994172573
+          0.018704522401094437
         ],
         [
-          "team_implied_total_avg",
-          0.018205901607871056
+          "pat_att_roll8",
+          0.016913289204239845
         ],
         [
-          "pat_att_roll5",
-          0.017927339300513268
-        ],
-        [
-          "pat_made_ewma",
-          0.017911134287714958
+          "fantasy_points_ppr_season_avg",
+          0.015917861834168434
         ],
         [
           "team_tds_per_game",
-          0.01790301688015461
+          0.014829727821052074
+        ],
+        [
+          "pat_made_ewma",
+          0.014648106880486012
         ]
       ]
     },
     "kicking_points": {
       "n_rows": 4247,
       "objective": "reg:squarederror",
-      "residual_std": 4.191879289499443,
+      "residual_std": 4.2574569299673115,
       "y_mean": 8.079821050153049,
       "top_features": [
         [
-          "passing_epa_ewma",
-          0.026538725942373276
-        ],
-        [
-          "missing_weather",
-          0.024900982156395912
+          "passing_air_yards_season_avg",
+          0.03507746756076813
         ],
         [
           "spread_line_team",
-          0.024028070271015167
+          0.026080869138240814
         ],
         [
-          "fg_att_roll3",
-          0.021968107670545578
+          "missing_weather",
+          0.023792454972863197
         ],
         [
-          "implied_team_total",
-          0.01939590647816658
+          "pat_made_roll8",
+          0.02269468456506729
         ],
         [
-          "temp",
-          0.01927724853157997
+          "is_indoor",
+          0.022644931450486183
+        ],
+        [
+          "pat_att_roll3",
+          0.02191426418721676
         ],
         [
           "wind",
-          0.01880876161158085
+          0.021892469376325607
         ],
         [
-          "bye_week_return",
-          0.018425315618515015
+          "passing_epa_ewma",
+          0.020295150578022003
         ]
       ]
     }

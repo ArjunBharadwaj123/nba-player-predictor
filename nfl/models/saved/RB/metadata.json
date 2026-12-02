@@ -1,284 +1,284 @@
 {
   "position": "RB",
-  "n_rows": 12875,
+  "n_rows": 12931,
   "targets": {
     "carries": {
-      "n_rows": 12875,
+      "n_rows": 12931,
       "objective": "count:poisson",
-      "residual_std": 4.294579181700804,
-      "y_mean": 7.183067961165048,
+      "residual_std": 4.2695715451312575,
+      "y_mean": 7.153816410177094,
       "top_features": [
         [
           "rushing_yards_ewma",
-          0.1618208885192871
+          0.20177306234836578
         ],
         [
           "carries_ewma",
-          0.12035761028528214
+          0.11161128431558609
         ],
         [
           "rushing_first_downs_ewma",
-          0.055671390146017075
-        ],
-        [
-          "carries_roll5",
-          0.0515144057571888
+          0.06138388067483902
         ],
         [
           "carries_roll3",
-          0.03043791465461254
+          0.0231942068785429
         ],
         [
-          "carries_prev",
-          0.0178587157279253
-        ],
-        [
-          "rushing_yards_roll5",
-          0.01112483348697424
+          "carries_roll5",
+          0.02017679251730442
         ],
         [
           "carries_roll8",
-          0.010926698334515095
+          0.014369484968483448
+        ],
+        [
+          "carries_prev",
+          0.011998690664768219
+        ],
+        [
+          "carries_season_avg",
+          0.010247346013784409
         ]
       ]
     },
     "rushing_yards": {
-      "n_rows": 12875,
+      "n_rows": 12931,
       "objective": "reg:squarederror",
-      "residual_std": 25.60488413354045,
-      "y_mean": 30.966368932038836,
+      "residual_std": 25.529892294957413,
+      "y_mean": 30.84749825999536,
       "top_features": [
         [
           "rushing_yards_ewma",
-          0.12111268937587738
+          0.11433378607034683
         ],
         [
           "fantasy_points_ewma",
-          0.08774071931838989
-        ],
-        [
-          "carries_ewma",
-          0.05010150372982025
+          0.0761072114109993
         ],
         [
           "carries_roll3",
-          0.04047186300158501
-        ],
-        [
-          "fantasy_points_component_ewma",
-          0.028319228440523148
-        ],
-        [
-          "rushing_yards_roll5",
-          0.019579622894525528
-        ],
-        [
-          "rushing_yards_roll8",
-          0.013588238507509232
+          0.05690127611160278
         ],
         [
           "fantasy_points_ppr_ewma",
-          0.012550978921353817
+          0.04193693771958351
+        ],
+        [
+          "carries_ewma",
+          0.03297722339630127
+        ],
+        [
+          "rushing_first_downs_ewma",
+          0.018496423959732056
+        ],
+        [
+          "rushing_yards_roll8",
+          0.016659511253237724
+        ],
+        [
+          "is_starter",
+          0.011691154912114143
         ]
       ]
     },
     "rushing_tds": {
-      "n_rows": 12875,
+      "n_rows": 12931,
       "objective": "count:poisson",
-      "residual_std": 0.46335390624176587,
-      "y_mean": 0.2272621359223301,
+      "residual_std": 0.4620870784722617,
+      "y_mean": 0.22635527028072075,
       "top_features": [
         [
+          "fantasy_points_ppr_ewma",
+          0.1594417691230774
+        ],
+        [
           "carries_roll3",
-          0.0847744271159172
+          0.09594649821519852
         ],
         [
           "rushing_yards_ewma",
-          0.06186334416270256
+          0.06574659794569016
         ],
         [
           "carries_ewma",
-          0.04947749897837639
+          0.042934317141771317
         ],
         [
           "rushing_yards_roll5",
-          0.03638838976621628
-        ],
-        [
-          "carries_roll5",
-          0.03528306633234024
-        ],
-        [
-          "fantasy_points_ewma",
-          0.020872944965958595
+          0.027297617867588997
         ],
         [
           "carries_prev",
-          0.020856257528066635
+          0.022098297253251076
         ],
         [
-          "rushing_first_downs_ewma",
-          0.016578033566474915
+          "fantasy_points_ewma",
+          0.012476238422095776
+        ],
+        [
+          "carries_roll8",
+          0.009245913475751877
         ]
       ]
     },
     "targets": {
-      "n_rows": 12875,
+      "n_rows": 12931,
       "objective": "count:poisson",
-      "residual_std": 1.7432705005166345,
-      "y_mean": 2.0625242718446604,
+      "residual_std": 1.726545725191489,
+      "y_mean": 2.0559894826386205,
       "top_features": [
         [
           "receptions_ewma",
-          0.12492915987968445
+          0.13824523985385895
         ],
         [
           "targets_ewma",
-          0.10169897228479385
+          0.10141155123710632
         ],
         [
           "targets_roll5",
-          0.048357248306274414
+          0.044749174267053604
         ],
         [
-          "targets_roll8",
-          0.025074172765016556
+          "target_share_ewma",
+          0.04148273542523384
         ],
         [
           "target_share_roll8",
-          0.017957454547286034
+          0.020404044538736343
         ],
         [
-          "fantasy_points_component_ewma",
-          0.014327021315693855
-        ],
-        [
-          "receiving_yards_ewma",
-          0.014179499819874763
+          "targets_roll8",
+          0.01771962270140648
         ],
         [
           "offense_pct_prev",
-          0.013608328066766262
+          0.01415612455457449
+        ],
+        [
+          "receiving_yards_ewma",
+          0.013405759818851948
         ]
       ]
     },
     "receptions": {
-      "n_rows": 12875,
+      "n_rows": 12931,
       "objective": "count:poisson",
-      "residual_std": 1.4746958139222195,
-      "y_mean": 1.5930873786407767,
+      "residual_std": 1.4760498324131484,
+      "y_mean": 1.5877349006264017,
       "top_features": [
         [
           "receptions_ewma",
-          0.12099380046129227
+          0.09755197912454605
         ],
         [
           "targets_ewma",
-          0.0905243456363678
+          0.09576717764139175
         ],
         [
           "target_share_ewma",
-          0.03668704256415367
+          0.0504177063703537
         ],
         [
-          "offense_pct_prev",
-          0.018568914383649826
+          "targets_roll8",
+          0.026171809062361717
         ],
         [
           "targets_roll5",
-          0.018496572971343994
+          0.02144889160990715
+        ],
+        [
+          "offense_pct_prev",
+          0.01916801743209362
         ],
         [
           "target_share_roll8",
-          0.015725672245025635
+          0.015947429463267326
         ],
         [
-          "receiving_yards_ewma",
-          0.015024758875370026
-        ],
-        [
-          "targets_season_avg",
-          0.012563182041049004
+          "offense_pct_roll5",
+          0.014646338298916817
         ]
       ]
     },
     "receiving_yards": {
-      "n_rows": 12875,
+      "n_rows": 12931,
       "objective": "reg:squarederror",
-      "residual_std": 14.810058379628527,
-      "y_mean": 12.041553398058252,
+      "residual_std": 14.58872038266042,
+      "y_mean": 12.002938674503133,
       "top_features": [
         [
-          "targets_ewma",
-          0.08436927944421768
-        ],
-        [
           "receptions_ewma",
-          0.05491478741168976
+          0.07212360948324203
         ],
         [
           "target_share_ewma",
-          0.04696686565876007
+          0.04897366091609001
+        ],
+        [
+          "targets_ewma",
+          0.042276836931705475
         ],
         [
           "receiving_yards_ewma",
-          0.044992078095674515
+          0.04126385971903801
         ],
         [
-          "wopr_season_avg",
-          0.02029465325176716
-        ],
-        [
-          "receiving_first_downs_season_avg",
-          0.017614932730793953
+          "offense_pct_roll5",
+          0.02600487507879734
         ],
         [
           "receiving_yards_season_avg",
-          0.016980672255158424
+          0.018787667155265808
         ],
         [
           "offense_pct_prev",
-          0.013576545752584934
+          0.013621833175420761
+        ],
+        [
+          "receiving_first_downs_season_avg",
+          0.012603641487658024
         ]
       ]
     },
     "receiving_tds": {
-      "n_rows": 12875,
+      "n_rows": 12931,
       "objective": "count:poisson",
-      "residual_std": 0.24769026892455884,
-      "y_mean": 0.06368932038834951,
+      "residual_std": 0.24795687174391037,
+      "y_mean": 0.0635681695151187,
       "top_features": [
         [
-          "targets_roll5",
-          0.03744248300790787
-        ],
-        [
-          "targets_roll8",
-          0.034169141203165054
-        ],
-        [
           "receptions_roll5",
-          0.033013127744197845
+          0.04512673243880272
         ],
         [
           "targets_ewma",
-          0.030597159639000893
-        ],
-        [
-          "receptions_ewma",
-          0.02624931000173092
+          0.039966147392988205
         ],
         [
           "targets_roll3",
-          0.022027842700481415
-        ],
-        [
-          "receiving_yards_roll8",
-          0.020366862416267395
+          0.02615128830075264
         ],
         [
           "receiving_yards_ewma",
-          0.018855463713407516
+          0.025090178474783897
+        ],
+        [
+          "targets_roll8",
+          0.02103785239160061
+        ],
+        [
+          "targets_roll5",
+          0.020847328007221222
+        ],
+        [
+          "receptions_roll8",
+          0.020349787548184395
+        ],
+        [
+          "receptions_ewma",
+          0.020097440108656883
         ]
       ]
     }
