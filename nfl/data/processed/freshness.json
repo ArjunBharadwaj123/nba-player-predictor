@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T07:50:24+00:00",
+  "updated_at": "2026-12-22T21:44:47+00:00",
   "seasons": [
     2018,
     2019,
@@ -25,5 +25,5 @@
     "nextgen_stats": false
   },
   "n_features": 287,
-  "n_serving_players": 716
+  "n_serving_players": 717
 }
